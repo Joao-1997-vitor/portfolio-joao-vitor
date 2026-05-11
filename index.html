@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - João Vitor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="menu">
+            <h1>João Vitor</h1>
+
+            <button id="btn-menu">☰</button>
+            <button id="btn-tema">🌙 Modo escuro</button>
+
+            <ul id="lista-menu">
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre" class="secao destaque">
+            <h2>Sobre mim</h2>
+            <p>
+                Olá! Meu nome é João Vitor Sousa Amaral. Sou profissional da área de operações,
+                dados e tecnologia, com experiência em análise de indicadores, criação de dashboards,
+                automações e melhoria de processos.
+            </p>
+            <p>
+                Tenho interesse em ciência de dados, desenvolvimento web, automação com Python,
+                Power BI, SQL e soluções que ajudem empresas a tomar melhores decisões.
+            </p>
+            <p>
+                Além da tecnologia, também tenho grande interesse por leitura, especialmente textos
+                históricos. Já iniciei uma graduação em História e mantenho interesse em pesquisas
+                sobre história, sociedade, futebol e torcidas organizadas.
+            </p>
+            <p>
+                Também desenvolvo um blog voltado para temas relacionados à história do futebol,
+                cultura das arquibancadas e movimentos sociais ligados às torcidas organizadas.
+            </p>
+        </section>
+
+        <section id="formacao" class="secao">
+            <h2>Formação</h2>
+            <ul>
+                <li>Graduação em Ciência de Dados - UNINTER</li>
+                <li>Graduação em História - iniciada anteriormente</li>
+                <li>Curso de Python - Fatec/EAD</li>
+                <li>Conhecimentos em HTML, CSS, JavaScript, Python, SQL e Power BI</li>
+                <li>Interesse em análise de dados, automações, história e desenvolvimento de sistemas</li>
+            </ul>
+        </section>
+
+        <section id="portfolio" class="secao">
+            <h2>Portfólio</h2>
+            <p>Alguns projetos e áreas de atuação:</p>
+
+            <div class="cards">
+                <div class="card">
+                    <h3>Dashboards Operacionais</h3>
+                    <p>Criação de painéis para acompanhamento de produtividade, SLA e indicadores operacionais.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Automações com Python</h3>
+                    <p>Desenvolvimento de scripts para reduzir tarefas repetitivas e melhorar processos internos.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Blog de História do Futebol</h3>
+                    <p>Projeto pessoal voltado à história do futebol, torcidas organizadas e cultura das arquibancadas.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="secao">
+            <h2>Contato</h2>
+
+            <form id="form-contato">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" placeholder="Digite seu nome">
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" placeholder="Digite seu e-mail">
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" placeholder="Digite sua mensagem"></textarea>
+
+                <button type="submit">Enviar mensagem</button>
+            </form>
+
+            <p id="mensagem-retorno"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - João Vitor Sousa Amaral</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

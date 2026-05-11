@@ -1,0 +1,248 @@
+/* Configuração geral da página */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Cabeçalho e menu */
+header {
+    background-color: #0f172a;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.menu {
+    max-width: 1100px;
+    margin: auto;
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.menu h1 {
+    font-size: 24px;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #38bdf8;
+}
+
+/* Botão usado no menu mobile */
+#btn-menu {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Botão de tema claro e escuro */
+#btn-tema {
+    background-color: #38bdf8;
+    color: #0f172a;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#btn-tema:hover {
+    background-color: white;
+}
+
+/* Seções principais */
+.secao {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.destaque {
+    background: linear-gradient(135deg, #0f172a, #1e40af);
+    color: white;
+}
+
+.secao h2 {
+    margin-bottom: 18px;
+    color: #1e40af;
+}
+
+.destaque h2 {
+    color: white;
+}
+
+.secao p {
+    margin-bottom: 12px;
+}
+
+.secao ul {
+    margin-left: 20px;
+}
+
+/* Cards do portfólio */
+.cards {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card {
+    background-color: #f1f5f9;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    border-left: 5px solid #1e40af;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #1e40af;
+}
+
+/* Formulário de contato */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input,
+textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+button[type="submit"] {
+    background-color: #1e40af;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: #0f172a;
+}
+
+#mensagem-retorno {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    background-color: #0f172a;
+    color: white;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Tema escuro aplicado pelo JavaScript */
+body.tema-escuro {
+    background-color: #020617;
+    color: #e5e7eb;
+}
+
+body.tema-escuro .secao {
+    background-color: #111827;
+    color: #e5e7eb;
+}
+
+body.tema-escuro .card {
+    background-color: #1f2937;
+    color: #e5e7eb;
+}
+
+body.tema-escuro input,
+body.tema-escuro textarea {
+    background-color: #020617;
+    color: white;
+    border: 1px solid #475569;
+}
+
+body.tema-escuro .secao h2,
+body.tema-escuro .card h3 {
+    color: #38bdf8;
+}
+
+body.tema-escuro .destaque {
+    background: linear-gradient(135deg, #020617, #1e3a8a);
+}
+
+/* Responsividade para celular */
+@media (max-width: 768px) {
+    .menu {
+        flex-wrap: wrap;
+    }
+
+    #btn-menu {
+        display: block;
+    }
+
+    .menu ul {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        margin-top: 15px;
+    }
+
+    .menu ul.ativo {
+        display: flex;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .secao {
+        margin: 20px;
+        padding: 25px;
+    }
+}
